@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+}
+
+.nav-links a:hover{
+    color: red;
+    
+    
+}
+
+.nav-links li{
+    list-style: none;
+    display: inline;
+    margin-left: 20px;
+    
+}
+
+nav{
+    background-color: orange;
+    color:white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px;
+}
+
+
+.fudonaki{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    align-items: center;
+}
+
+.fudonaki div{
+    margin-left: 10px;
+    
+}
+
+.fudonaki h3{
+    color: orange;
+    font-size: 50px;
+}
+.fudonaki button{
+    background-color: orange;
+    color: blue;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+}
+
+.fudonaki button:hover{
+    background-color: aqua;
+}
+
